@@ -1,0 +1,94 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "name": "Đại Chiến Ngân Hà",
+      "genre": "Viễn tưởng",
+      "duration": 142,
+      "age": "T13",
+      "rating": 8.8,
+      "price": 85000,
+      "emoji": "🚀",
+      "poster": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+      "id": 2,
+      "name": "Kẻ Trộm Mặt Trăng",
+      "genre": "Hoạt hình",
+      "duration": 105,
+      "age": "P",
+      "rating": 8.4,
+      "price": 75000,
+      "emoji": "🌙",
+      "poster": "https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+      "id": 3,
+      "name": "Lời Nguyền Bóng Đêm",
+      "genre": "Kinh dị",
+      "duration": 118,
+      "age": "T16",
+      "rating": 7.9,
+      "price": 90000,
+      "emoji": "👻",
+      "poster": "https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+      "id": 4,
+      "name": "Thanh Xuân Rực Rỡ",
+      "genre": "Tình cảm",
+      "duration": 110,
+      "age": "T13",
+      "rating": 8.2,
+      "price": 75000,
+      "emoji": "🌸",
+      "poster": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+      "id": 5,
+      "name": "Đường Đua Tử Thần",
+      "genre": "Hành động",
+      "duration": 126,
+      "age": "T16",
+      "rating": 8.1,
+      "price": 95000,
+      "emoji": "🏎️",
+      "poster": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+      "id": 6,
+      "name": "Hành Tinh Bí Ẩn",
+      "genre": "Viễn tưởng",
+      "duration": 133,
+      "age": "T13",
+      "rating": 8.6,
+      "price": 85000,
+      "emoji": "🪐",
+      "poster": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+      "id": 7,
+      "name": "Chuyến Phiêu Lưu Kỳ Thú",
+      "genre": "Hoạt hình",
+      "duration": 98,
+      "age": "P",
+      "rating": 8.0,
+      "price": 70000,
+      "emoji": "🧭",
+      "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=85"
+    },
+    {
+      "id": 8,
+      "name": "Bí Mật Sau Cánh Cửa",
+      "genre": "Kinh dị",
+      "duration": 121,
+      "age": "T16",
+      "rating": 7.7,
+      "price": 90000,
+      "emoji": "🚪",
+      "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=85"
+    }
+  ],
+  "showtimes": ["09:00", "11:30", "14:00", "17:30", "20:00"],
+  "paymentMethods": ["Thanh toán tại quầy", "Chuyển khoản (mô phỏng)"]
+}
